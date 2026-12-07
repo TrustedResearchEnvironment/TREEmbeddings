@@ -30,7 +30,9 @@ jobs:
       
       - name: Build project
         run: npm run build
-
+        env:
+          TRE_APP_URL: ${{ vars.DEV_TRE_APP_URL }}
+    
       - name: Install AzCopy
         run: |
           # Download and install AzCopy
