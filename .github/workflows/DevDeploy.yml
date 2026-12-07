@@ -32,6 +32,11 @@ jobs:
         run: npm run build
         env:
           TRE_APP_URL: ${{ vars.DEV_TRE_APP_URL }}
+
+      - name: Display TRE app URL
+        run: echo "Using TRE_APP_URL=$TRE_APP_URL"
+        env:
+          TRE_APP_URL: ${{ vars.DEV_TRE_APP_URL }}
     
       - name: Install AzCopy
         run: |
